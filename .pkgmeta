@@ -1,0 +1,3 @@
+package-as: HideCraftingChat
+ignore:
+    - tests

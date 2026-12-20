@@ -1,8 +1,8 @@
-## Interface: 120001, 120005
+## Interface: 120107, 16001
 ## Title: Hide Crafting Messages
-## Notes: Hides crafting messages in chat
+## Notes: Hides other players' crafting announcements while keeping your own crafts and loot visible.
 ## Author: Moltun-Zuljin-US
-## Version: 1.0.4
+## Version: 1.0.7
 
 ## Category: Chat
 
